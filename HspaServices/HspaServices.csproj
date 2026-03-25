@@ -6,4 +6,10 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\HspaCommon\HspaCommon.csproj" />
+    <ProjectReference Include="..\HspaDatabase\HspaDatabase.csproj" />
+    <ProjectReference Include="..\HspaEntities\HspaEntities.csproj" />
+  </ItemGroup>
+
 </Project>
