@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HspaWebApi", "HspaWebApi\HspaWebApi.csproj", "{B49EA861-6AC9-4AE8-BF91-1F29C763BDB8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HspaCommon", "HspaCommon\HspaCommon.csproj", "{48C267EA-EC47-4060-A633-4B906B58D3CF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HspaDatabase", "HspaDatabase\HspaDatabase.csproj", "{CA8FEB94-B662-48CE-9065-7469BE7A3CCD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HspaDatabaseScripts", "HspaDatabaseScripts\HspaDatabaseScripts.csproj", "{6777A160-DD20-47DA-9DE1-CEA53B905533}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HspaEntities", "HspaEntities\HspaEntities.csproj", "{EAA263A2-3AAB-459B-A4DA-58D8C5E94089}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HspaServices", "HspaServices\HspaServices.csproj", "{21BC5DF5-1623-44F0-954D-77E6484974AA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B49EA861-6AC9-4AE8-BF91-1F29C763BDB8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B49EA861-6AC9-4AE8-BF91-1F29C763BDB8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B49EA861-6AC9-4AE8-BF91-1F29C763BDB8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B49EA861-6AC9-4AE8-BF91-1F29C763BDB8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{48C267EA-EC47-4060-A633-4B906B58D3CF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{48C267EA-EC47-4060-A633-4B906B58D3CF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{48C267EA-EC47-4060-A633-4B906B58D3CF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{48C267EA-EC47-4060-A633-4B906B58D3CF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CA8FEB94-B662-48CE-9065-7469BE7A3CCD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CA8FEB94-B662-48CE-9065-7469BE7A3CCD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CA8FEB94-B662-48CE-9065-7469BE7A3CCD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CA8FEB94-B662-48CE-9065-7469BE7A3CCD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6777A160-DD20-47DA-9DE1-CEA53B905533}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6777A160-DD20-47DA-9DE1-CEA53B905533}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6777A160-DD20-47DA-9DE1-CEA53B905533}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6777A160-DD20-47DA-9DE1-CEA53B905533}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EAA263A2-3AAB-459B-A4DA-58D8C5E94089}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EAA263A2-3AAB-459B-A4DA-58D8C5E94089}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EAA263A2-3AAB-459B-A4DA-58D8C5E94089}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EAA263A2-3AAB-459B-A4DA-58D8C5E94089}.Release|Any CPU.Build.0 = Release|Any CPU
+		{21BC5DF5-1623-44F0-954D-77E6484974AA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{21BC5DF5-1623-44F0-954D-77E6484974AA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{21BC5DF5-1623-44F0-954D-77E6484974AA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{21BC5DF5-1623-44F0-954D-77E6484974AA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E68A0922-3980-469E-BBA8-F578E43A71A4}
+	EndGlobalSection
+EndGlobal
